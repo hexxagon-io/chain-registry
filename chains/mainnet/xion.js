@@ -9,12 +9,12 @@ module.exports = {
   "prefix": "xion",
   "coinType": "118",
   "baseAsset": "uxion",
-  "name": "Xion",
+  "name": "Verona",
   "chainRegistryName": "xion",
   "disabledModules": [
     "swap"
   ],
-  "icon": process.env.CF_PAGES_URL + '/img/chains/xion.png',
+  "icon": process.env.CF_PAGES_URL + '/img/chains/verona.png',
   "gitRepo": "https://github.com/burnt-labs/xion",
   "autoCompound": {
     "enabled": true,
@@ -29,9 +29,9 @@ module.exports = {
   "tokens": [
     {
       "token": "uxion",
-      "symbol": "XION",
-      "name": "xion",
-      "icon": process.env.CF_PAGES_URL + '/img/coins/XION.png',
+      "symbol": "VERONA",
+      "name": "Verona",
+      "icon": process.env.CF_PAGES_URL + '/img/coins/VERONA.png',
       "decimals": 6,
       "coinGeckoID": "xion-2"
     },
